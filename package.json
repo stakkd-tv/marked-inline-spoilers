@@ -52,7 +52,7 @@
     "marked": ">=1 <19"
   },
   "devDependencies": {
-    "@arethetypeswrong/cli": "^0.18.5",
+    "@arethetypeswrong/cli": "^0.18.6",
     "@babel/core": "^8.1.5",
     "@babel/preset-env": "^8.1.5",
     "@markedjs/eslint-config": "^1.0.14",
